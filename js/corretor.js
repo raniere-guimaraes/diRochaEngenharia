@@ -4,7 +4,7 @@
 const usuarioCorreto = "admin";
 
 // Senha definida pelo programador
-const senhaCorreta = "123456";
+const senhaCorreta = obterSenhaCorretor();
 
 document
   .getElementById("formulario")

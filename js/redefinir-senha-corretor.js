@@ -1,0 +1,29 @@
+document
+  .getElementById("formulario-redefinir")
+  .addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const senhaAtual = document.getElementById("senha-atual").value;
+    const novaSenha = document.getElementById("nova-senha").value;
+    const mensagem = document.getElementById("mensagem");
+
+    if (senhaAtual !== obterSenhaCorretor()) {
+      mensagem.textContent = "A senha atual está incorreta.";
+      return;
+    }
+
+    if (novaSenha.trim() === "") {
+      mensagem.textContent = "Digite uma nova senha.";
+      return;
+    }
+
+    if (novaSenha === senhaAtual) {
+      mensagem.textContent = "A nova senha deve ser diferente da senha atual.";
+      return;
+    }
+
+    salvarSenhaCorretor(novaSenha);
+    mensagem.textContent =
+      "Senha redefinida com sucesso. Volte à Área do Corretor para entrar com a nova senha.";
+    document.getElementById("formulario-redefinir").reset();
+  });

@@ -77,6 +77,17 @@ button + button {
     margin-top: 10px;
 }
 
+.link-redefinir-senha {
+    display: block;
+    margin: 0 0 12px;
+    color: #2878b5;
+    text-align: center;
+}
+
+.link-redefinir-senha:hover {
+    text-decoration: underline;
+}
+
 /* Efeito ao passar o mouse */
 button:hover {
     background-color: #1f5f91;
@@ -88,4 +99,9 @@ button:hover {
     margin-top: 20px;
     font-weight: bold;
     color: #1f3c5b;
+}
+
+.orientacao {
+    margin-bottom: 20px;
+    color: #333;
 }

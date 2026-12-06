@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Redefinir Senha | di Rocha Engenharia</title>
+
+    <link rel="stylesheet" href="css/corretor.css">
+    <script src="js/corretor-auth.js" defer></script>
+    <script src="js/redefinir-senha-corretor.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>Redefinir Senha</h1>
+
+        <form id="formulario-redefinir">
+
+            <label for="senha-atual">Senha atual:</label>
+            <input type="password" id="senha-atual" placeholder="Digite sua senha atual" required>
+
+            <label for="nova-senha">Nova senha:</label>
+            <input type="password" id="nova-senha" placeholder="Digite sua nova senha" required>
+
+            <button type="submit">Redefinir Senha</button>
+            <button type="button" onclick="window.location.href='corretor.html'">Voltar</button>
+
+        </form>
+
+        <p id="mensagem" aria-live="polite"></p>
+
+    </main>
+
+</body>
+
+</html>
