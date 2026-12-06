@@ -148,7 +148,7 @@ a {
         linear-gradient(90deg,
             rgba(23, 44, 70, 0.90),
             rgba(253, 254, 255, 0.1)),
-        url("C:\\Users\\Raniere\\OneDrive\\Programação Web\\Projeto - Rocha Engenharia\\imagens\\fachada_predio.png");
+        url("imagens\fachada_predio.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
