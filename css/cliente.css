@@ -1,0 +1,91 @@
+/* Configurações gerais da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf2f8;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+/* Cartão do formulário */
+.container {
+    background-color: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    color: #1f3c5b;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+/* Rótulos dos campos */
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Campos de entrada */
+input {
+    width: 100%;
+    padding: 5px;
+    margin-bottom: 20px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/* Destaque ao selecionar um campo */
+input:focus {
+    outline: none;
+    border-color: #2878b5;
+}
+
+/* Botão */
+button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+
+    background-color: #2878b5;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button+button {
+    margin-top: 10px;
+}
+
+/* Efeito ao passar o mouse */
+button:hover {
+    background-color: #1f5f91;
+}
+
+/* Mensagem apresentada pelo JavaScript */
+#mensagem {
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #1f3c5b;
+}

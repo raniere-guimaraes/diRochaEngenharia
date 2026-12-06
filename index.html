@@ -1,13 +1,254 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Rocha Engenharia | Empreendimentos</title>
+
+    <link rel="stylesheet" href="C:\\Users\\Raniere\\OneDrive\\Programação Web\\Projeto - Rocha Engenharia\\css\\style.css">
 </head>
+
 <body>
 
-    <h1>Hello, World!</h1>
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">RE</span>
+                <span>
+                    <strong>ROCHA ENGENHARIA</strong>
+                    <small>Construindo seu futuro</small>
+                </span>
+            </a>
+
+            <nav class="navbar">
+                <a href="empreendimento.html" class="btn-empreendimento">
+                    Empreendimento
+                </a>
+                <a href="cliente.html" class="btn-cliente">
+                    Área do Cliente
+                </a>
+                <a href="corretor.html" class="btn-corretor">
+                    Área do Corretor
+                </a>
+                <a href="mensagem.html" class="btn-mensagem">
+                    Mensagem
+                </a>
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+        <!-- APRESENTAÇÃO -->
+        <section id="inicio" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="tag">ROCHA ENGENHARIA</span>
+                    <h1>Seu novo imóvel começa aqui.</h1>
+                    <p>
+                        Conheça nosso empreendimento e acompanhe
+                        a disponibilidade das unidades.
+                        Transparência e confiança em cada etapa
+                        da realização do seu sonho.
+                    </p>
+                    <a href="#empreendimento" class="btn-primary">
+                        Conheça o empreendimento
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- EMPREENDIMENTO -->
+        <section id="empreendimento" class="empreendimento">
+
+            <div class="container">
+
+                <div class="section-title">
+                    <span class="tag">NOSSO EMPREENDIMENTO</span>
+                    <h2>Conheça as unidades</h2>
+
+                    <p>
+                        Confira a planta ilustrativa e consulte
+                        a disponibilidade dos apartamentos.
+                    </p>
+                </div>
+
+
+                <!-- LEGENDA -->
+                <div class="legenda">
+
+                    <div class="legenda-item">
+                        <span class="cor-disponivel"></span>
+                        Disponível
+                    </div>
+
+                    <div class="legenda-item">
+                        <span class="cor-vendido"></span>
+                        Vendido
+                    </div>
+
+                </div>
+
+
+                <!-- PLANTA BAIXA -->
+                <div class="planta-container">
+
+                    <div class="planta">
+
+                        <!-- UNIDADES SUPERIORES -->
+                        <div class="apartamento disponivel"
+                             id="ap-101"
+                             data-unidade="101">
+
+                            <span class="numero">101</span>
+                            <strong>APARTAMENTO</strong>
+                            <small>Disponível</small>
+
+                        </div>
+
+
+                        <div class="apartamento disponivel"
+                             id="ap-102"
+                             data-unidade="102">
+
+                            <span class="numero">102</span>
+                            <strong>APARTAMENTO</strong>
+                            <small>Disponível</small>
+
+                        </div>
+
+
+                        <div class="apartamento disponivel"
+                             id="ap-103"
+                             data-unidade="103">
+
+                            <span class="numero">103</span>
+                            <strong>APARTAMENTO</strong>
+                            <small>Disponível</small>
+
+                        </div>
+
+
+                        <!-- CIRCULAÇÃO -->
+                        <div class="corredor">
+                            CIRCULAÇÃO / CORREDOR
+                        </div>
+
+
+                        <!-- UNIDADES INFERIORES -->
+                        <div class="apartamento disponivel"
+                             id="ap-104"
+                             data-unidade="104">
+
+                            <span class="numero">104</span>
+                            <strong>APARTAMENTO</strong>
+                            <small>Disponível</small>
+
+                        </div>
+
+
+                        <div class="apartamento vendido"
+                             id="ap-105"
+                             data-unidade="105">
+
+                            <span class="numero">105</span>
+                            <strong>APARTAMENTO</strong>
+                            <small>Vendido</small>
+
+                        </div>
+
+
+                        <div class="apartamento disponivel"
+                             id="ap-106"
+                             data-unidade="106">
+
+                            <span class="numero">106</span>
+                            <strong>APARTAMENTO</strong>
+                            <small>Disponível</small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <p class="aviso">
+                    * A disponibilidade das unidades está sujeita
+                    à confirmação pela equipe de vendas.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOBRE -->
+        <section id="sobre" class="sobre">
+
+            <div class="container sobre-content">
+
+                <div>
+                    <span class="tag">QUEM SOMOS</span>
+
+                    <h2>Sobre a Rocha Engenharia</h2>
+
+                    <p>
+                        A Rocha Engenharia trabalha para transformar
+                        projetos em realidade, oferecendo soluções
+                        em engenharia e empreendimentos imobiliários.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer id="contato" class="footer">
+
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+                <h3>ROCHA ENGENHARIA</h3>
+                <p>Construindo seu futuro.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Institucional</h4>
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#empreendimento">Empreendimento</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Contato</h4>
+                <a href="mailto:contato@rochaengenharia.com.br">
+                    E-mail
+                </a>
+                <a href="#contato">Telefone / WhatsApp</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>
+                &copy; 2026 Rocha Engenharia.
+                Todos os direitos reservados.
+            </p>
+        </div>
+
+    </footer>
 
 </body>
 </html>

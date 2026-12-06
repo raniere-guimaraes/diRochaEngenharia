@@ -1,0 +1,521 @@
+/* ==========================
+   CONFIGURAÇÕES GERAIS
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #263445;
+    background-color: #FFFFFF;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* ==========================
+   HEADER
+========================== */
+
+.header {
+    background-color: #172C46;
+    color: #FFFFFF;
+    padding: 18px 0;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #FFFFFF;
+}
+
+.logo-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    background-color: #B8955B;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.logo strong {
+    display: block;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.logo small {
+    display: block;
+    font-size: 11px;
+    color: #D0D8E2;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navbar a {
+    color: #FFFFFF;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #D6B77E;
+}
+
+.navbar .btn-empreendimento {
+    background-color: #B8955B;
+    padding: 10px 16px;
+    border-radius: 5px;
+}
+
+.navbar .btn-empreendimento:hover {
+    background-color: #967442;
+    color: #FFFFFF;
+}
+
+.navbar .btn-cliente {
+    background-color: #B8955B;
+    padding: 10px 16px;
+    border-radius: 5px;
+}
+
+.navbar .btn-cliente:hover {
+    background-color: #967442;
+    color: #FFFFFF;
+}
+
+.navbar .btn-corretor {
+    background-color: #B8955B;
+    padding: 10px 16px;
+    border-radius: 5px;
+}
+
+.navbar .btn-corretor:hover {
+    background-color: #967442;
+    color: #FFFFFF;
+}
+
+.navbar .btn-mensagem {
+    background-color: #B8955B;
+    padding: 10px 16px;
+    border-radius: 5px;
+}
+
+.navbar .btn-mensagem:hover {
+    background-color: #967442;
+    color: #FFFFFF;
+}
+
+/* ==========================
+   HERO / APRESENTAÇÃO
+========================== */
+
+
+.hero {
+    background:
+        linear-gradient(90deg,
+            rgba(23, 44, 70, 0.90),
+            rgba(253, 254, 255, 0.1)),
+        url("C:\\Users\\Raniere\\OneDrive\\Programação Web\\Projeto - Rocha Engenharia\\imagens\\fachada_predio.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 430px;
+}
+
+.hero-content {
+    padding: 70px 0;
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+.tag {
+    display: inline-block;
+    color: #B8955B;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #FFFFFF;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #E0E5EB;
+    margin-bottom: 30px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #B8955B;
+    color: #FFFFFF;
+    padding: 13px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #967442;
+}
+
+
+/* ==========================
+   EMPREENDIMENTO
+========================== */
+
+.empreendimento {
+    padding: 75px 0;
+    background-color: #F3F5F7;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title h2 {
+    font-size: 30px;
+    color: #172C46;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #687789;
+}
+
+
+/* ==========================
+   LEGENDA
+========================== */
+
+.legenda {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.legenda-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.cor-disponivel,
+.cor-vendido {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border-radius: 3px;
+}
+
+.cor-disponivel {
+    background-color: #A9D8BC;
+}
+
+.cor-vendido {
+    background-color: #D9A6A6;
+}
+
+
+/* ==========================
+   PLANTA BAIXA
+========================== */
+
+.planta-container {
+    display: flex;
+    justify-content: center;
+}
+
+.planta {
+    width: 100%;
+    max-width: 850px;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 8px;
+
+    padding: 18px;
+
+    background-color: #FFFFFF;
+
+    border: 5px solid #172C46;
+
+    border-radius: 5px;
+}
+
+.apartamento {
+    min-height: 145px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    border: 3px solid #172C46;
+    border-radius: 4px;
+
+    text-align: center;
+    padding: 10px;
+}
+
+.apartamento .numero {
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.apartamento strong {
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.apartamento small {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.disponivel {
+    background-color: #A9D8BC;
+    color: #234C36;
+}
+
+.vendido {
+    background-color: #D9A6A6;
+    color: #702F2F;
+}
+
+.corredor {
+    grid-column: 1 / 4;
+
+    min-height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #E2E6EA;
+
+    border: 2px dashed #8794A3;
+
+    color: #526171;
+
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.aviso {
+    text-align: center;
+    margin-top: 20px;
+    color: #687789;
+    font-size: 12px;
+}
+
+
+/* ==========================
+   SOBRE
+========================== */
+
+.sobre {
+    padding: 70px 0;
+    background-color: #FFFFFF;
+}
+
+.sobre-content {
+    max-width: 850px;
+}
+
+.sobre h2 {
+    font-size: 30px;
+    color: #172C46;
+    margin-bottom: 15px;
+}
+
+.sobre p {
+    color: #687789;
+    font-size: 16px;
+}
+
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer {
+    background-color: #172C46;
+    color: #FFFFFF;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 45px 0;
+}
+
+.footer-brand h3 {
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.footer-brand p {
+    color: #D0D8E2;
+    font-size: 13px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-links h4 {
+    color: #D6B77E;
+    margin-bottom: 5px;
+}
+
+.footer-links a {
+    color: #D0D8E2;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    color: #FFFFFF;
+}
+
+.copyright {
+    text-align: center;
+    padding: 18px;
+    border-top: 1px solid #40536A;
+    color: #D0D8E2;
+    font-size: 12px;
+}
+
+
+/* ==========================
+   RESPONSIVIDADE
+========================== */
+
+@media (max-width: 768px) {
+
+    .header-content {
+        flex-direction: column;
+    }
+
+    .navbar {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .footer-content {
+        flex-wrap: wrap;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .navbar {
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .planta {
+        gap: 4px;
+        padding: 8px;
+        border-width: 3px;
+    }
+
+    .apartamento {
+        min-height: 105px;
+        padding: 5px;
+        border-width: 2px;
+    }
+
+    .apartamento .numero {
+        font-size: 21px;
+    }
+
+    .apartamento strong {
+        font-size: 9px;
+    }
+
+    .apartamento small {
+        font-size: 10px;
+    }
+
+    .corredor {
+        font-size: 10px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+}

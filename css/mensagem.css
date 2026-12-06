@@ -1,0 +1,200 @@
+/* Página de contato */
+.banner-contato {
+    padding: 30px 6%;
+    color: white;
+    background: linear-gradient(105deg, #06264b, #086bb5 72%, #4ba3df);
+}
+
+.banner-contato .chamada {
+    color: #b6ddff;
+}
+
+.banner-contato h1 {
+    margin: 0 0 5px;
+    font-size: clamp(34px, 4vw, 48px);
+}
+
+.banner-contato p:last-child {
+    margin: 0;
+    font-size: 20px;
+}
+
+.contato {
+    padding: 30px 0 38px;
+    display: grid;
+    grid-template-columns: .8fr 1.4fr;
+    gap: 28px;
+}
+
+.informacoes {
+    padding: 27px;
+    border-radius: 17px;
+    background: var(--fundo-claro);
+}
+
+.icone-envelope {
+    width: 115px;
+    height: 85px;
+    margin: 0 auto 15px;
+    display: grid;
+    place-items: center;
+    border-radius: 15px;
+    color: white;
+    background: linear-gradient(145deg, #49b4ff, #0064d9);
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.informacoes h2 {
+    margin: 0 0 8px;
+    font-size: 29px;
+}
+
+.informacoes>p {
+    margin: 0 0 18px;
+}
+
+.dado {
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    border-top: 1px solid #c8def2;
+}
+
+.dado>span {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    border-radius: 9px;
+    color: #075fc3;
+    background: #d1eaff;
+    font-size: 23px;
+}
+
+.dado p {
+    margin: 0;
+}
+
+.formulario {
+    padding: 28px 32px;
+    border: 1px solid #cbd8e8;
+    border-radius: 17px;
+}
+
+.grupo {
+    margin-bottom: 18px;
+}
+
+.grupo label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.grupo label span,
+.observacao span {
+    color: #df3030;
+}
+
+.grupo input,
+.grupo textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #aab8cb;
+    border-radius: 9px;
+    font: inherit;
+    color: var(--texto);
+}
+
+.grupo input:focus,
+.grupo textarea:focus {
+    outline: 2px solid #83bfff;
+    border-color: var(--azul);
+}
+
+.grupo textarea {
+    resize: vertical;
+}
+
+.enviar {
+    width: 100%;
+    font-size: 17px;
+}
+
+.observacao {
+    margin: 9px 0 0;
+    color: #52617a;
+    font-size: 14px;
+}
+
+/* Rodapé */
+.rodape {
+    padding: 22px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px;
+    color: white;
+    background: #031b36;
+}
+
+.rodape p {
+    margin: 0;
+    text-align: center;
+}
+
+.rodape>small {
+    width: 100%;
+    color: #d4e2f2;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .cabecalho {
+        flex-direction: column;
+    }
+
+    .servicos {
+        grid-template-columns: 1fr;
+    }
+
+    .contato {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    nav {
+        justify-content: center;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    .banner-principal {
+        padding: 32px 6%;
+    }
+
+    .ilustracao-notebook {
+        display: none;
+    }
+
+    .sobre {
+        grid-template-columns: 1fr;
+    }
+
+    .formulario,
+    .informacoes {
+        padding: 21px;
+    }
+
+    .rodape {
+        justify-content: center;
+        text-align: center;
+    }
+}
