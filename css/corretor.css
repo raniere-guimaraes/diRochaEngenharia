@@ -1,7 +1,7 @@
 /* Configurações gerais da página */
 body {
     font-family: Arial, sans-serif;
-    background-color: #eaf2f8;
+    background-color: #172C46;
     margin: 0;
     padding: 0;
 
@@ -14,7 +14,7 @@ body {
 
 /* Cartão do formulário */
 .container {
-    background-color: white;
+    background-color: #ffffff;
     width: 350px;
     padding: 30px;
     border-radius: 12px;
