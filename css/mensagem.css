@@ -1,12 +1,66 @@
+:root {
+    --fundo-claro: #F3F5F7;
+    --texto: #263445;
+    --azul: #172C46;
+    --dourado: #B8955B;
+    --dourado-escuro: #967442;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--texto);
+    background-color: #FFFFFF;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #FFFFFF;
+}
+
+.marca .simbolo {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    color: #FFFFFF;
+    background-color: var(--dourado);
+    font-weight: bold;
+}
+
+.marca strong,
+.marca small {
+    display: block;
+}
+
+.marca small {
+    color: #D0D8E2;
+    font-size: 11px;
+}
+
 /* Página de contato */
 .banner-contato {
     padding: 30px 6%;
-    color: white;
-    background: linear-gradient(105deg, #06264b, #086bb5 72%, #4ba3df);
+    color: #FFFFFF;
+    background: linear-gradient(105deg, #172C46, #233F62 72%, #34516F);
 }
 
 .banner-contato .chamada {
-    color: #b6ddff;
+    color: #D6B77E;
+    font-weight: bold;
+    letter-spacing: 2px;
 }
 
 .banner-contato h1 {
@@ -28,7 +82,7 @@
 
 .informacoes {
     padding: 27px;
-    border-radius: 17px;
+    border-radius: 8px;
     background: var(--fundo-claro);
 }
 
@@ -38,9 +92,9 @@
     margin: 0 auto 15px;
     display: grid;
     place-items: center;
-    border-radius: 15px;
-    color: white;
-    background: linear-gradient(145deg, #49b4ff, #0064d9);
+    border-radius: 8px;
+    color: #FFFFFF;
+    background: var(--dourado);
     font-size: 34px;
     font-weight: bold;
 }
@@ -59,7 +113,7 @@
     display: flex;
     align-items: center;
     gap: 13px;
-    border-top: 1px solid #c8def2;
+    border-top: 1px solid #D5DCE5;
 }
 
 .dado>span {
@@ -67,9 +121,9 @@
     height: 45px;
     display: grid;
     place-items: center;
-    border-radius: 9px;
-    color: #075fc3;
-    background: #d1eaff;
+    border-radius: 8px;
+    color: var(--azul);
+    background: #E7DCC7;
     font-size: 23px;
 }
 
@@ -79,8 +133,9 @@
 
 .formulario {
     padding: 28px 32px;
-    border: 1px solid #cbd8e8;
-    border-radius: 17px;
+    border: 1px solid #D5DCE5;
+    border-radius: 8px;
+    background-color: #FFFFFF;
 }
 
 .grupo {
@@ -102,16 +157,16 @@
 .grupo textarea {
     width: 100%;
     padding: 13px 14px;
-    border: 1px solid #aab8cb;
-    border-radius: 9px;
+    border: 1px solid #B8C2CE;
+    border-radius: 5px;
     font: inherit;
     color: var(--texto);
 }
 
 .grupo input:focus,
 .grupo textarea:focus {
-    outline: 2px solid #83bfff;
-    border-color: var(--azul);
+    outline: 2px solid #D6B77E;
+    border-color: var(--dourado);
 }
 
 .grupo textarea {
@@ -121,11 +176,23 @@
 .enviar {
     width: 100%;
     font-size: 17px;
+    padding: 13px 22px;
+    border: 0;
+    border-radius: 5px;
+    color: #FFFFFF;
+    background-color: var(--dourado);
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.enviar:hover {
+    background-color: var(--dourado-escuro);
 }
 
 .observacao {
     margin: 9px 0 0;
-    color: #52617a;
+    color: #687789;
     font-size: 14px;
 }
 
@@ -137,8 +204,16 @@
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 18px;
-    color: white;
-    background: #031b36;
+    color: #FFFFFF;
+    background: var(--azul);
+}
+
+.rodape a {
+    color: #D6B77E;
+}
+
+.rodape a:hover {
+    color: #FFFFFF;
 }
 
 .rodape p {
@@ -148,15 +223,11 @@
 
 .rodape>small {
     width: 100%;
-    color: #d4e2f2;
+    color: #D0D8E2;
     text-align: center;
 }
 
 @media (max-width: 900px) {
-    .cabecalho {
-        flex-direction: column;
-    }
-
     .servicos {
         grid-template-columns: 1fr;
     }
@@ -167,15 +238,6 @@
 }
 
 @media (max-width: 650px) {
-    nav {
-        justify-content: center;
-    }
-
-    nav a {
-        padding: 8px 10px;
-        font-size: 14px;
-    }
-
     .banner-principal {
         padding: 32px 6%;
     }
