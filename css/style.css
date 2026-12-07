@@ -55,21 +55,16 @@ a {
 }
 
 .logo-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 48px;
-    height: 48px;
-    background-color: #B8955B;
+    width: 170px;
+    height: 85px;
+    object-fit: cover;
     border-radius: 8px;
-    font-size: 18px;
-    font-weight: bold;
 }
 
-.logo strong {
-    display: block;
-    font-size: 18px;
-    letter-spacing: 1px;
+.logo-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .logo small {
