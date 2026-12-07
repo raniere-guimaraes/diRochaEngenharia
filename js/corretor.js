@@ -1,7 +1,9 @@
 // JavaScript para validação do formulário de login
 
 // Usuário definido pelo programador
-const usuarioCorreto = "admin";
+const usuarioCorreto_1 = "admin";
+const usuarioCorreto_2 = "leonardo.lima";
+const usuarioCorreto_3 = "raniere.rocha";
 
 // Senha definida pelo programador
 const senhaCorreta = obterSenhaCorretor();
@@ -26,7 +28,7 @@ document
       document.getElementById("mensagem").textContent =
         "O campo senha é obrigatório!";
     } 
-    else if (usuario !== usuarioCorreto) {
+    else if (usuario !== usuarioCorreto_1 && usuario !== usuarioCorreto_2 && usuario !== usuarioCorreto_3) {
       document.getElementById("mensagem").textContent = "Usuário incorreto!";
     }
     else if (senha !== senhaCorreta) {

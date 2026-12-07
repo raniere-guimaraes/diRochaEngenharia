@@ -9,6 +9,7 @@
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/empreendimento.css">
+    <script src="js/galeria-empreendimento.js" defer></script>
 </head>
 
 <body>
@@ -46,69 +47,25 @@
         <section class="galeria-empreendimento">
             <div class="container">
 
-                <h1 class="titulo-empreendimento">
-                    Conheça nosso empreendimento e nossas unidades
-                </h1>
+                <h1 class="titulo-empreendimento">Nossos Empreendimentos</h1>
+                <p class="descricao-empreendimento">
+                    Conheça nosso empreendimento e nossas unidades.
+                </p>
 
                 <div class="galeria-fotos">
-                    <figure>
-                        <img src="imagens/imagens_residencial/foto_01.jpeg"
-                             alt="Foto 01 do empreendimento residencial" loading="lazy">
-                        <figcaption>Foto 01</figcaption>
-                    </figure>
-
-                    <figure>
-                        <img src="imagens/imagens_residencial/foto_02.jpeg"
-                             alt="Foto 02 do empreendimento residencial" loading="lazy">
-                        <figcaption>Foto 02</figcaption>
-                    </figure>
-
-                    <figure>
-                        <img src="imagens/imagens_residencial/foto_03.jpeg"
-                             alt="Foto 03 do empreendimento residencial" loading="lazy">
-                        <figcaption>Foto 03</figcaption>
-                    </figure>
-
-                    <figure>
-                        <img src="imagens/imagens_residencial/foto_04.jpeg"
-                             alt="Foto 04 do empreendimento residencial" loading="lazy">
-                        <figcaption>Foto 04</figcaption>
-                    </figure>
-
-                    <figure>
-                        <img src="imagens/imagens_residencial/foto_05.jpeg"
-                             alt="Foto 05 do empreendimento residencial" loading="lazy">
-                        <figcaption>Foto 05</figcaption>
-                    </figure>
-
-                    <figure>
-                        <img src="imagens/imagens_residencial/foto_06.jpeg"
-                             alt="Foto 06 do empreendimento residencial" loading="lazy">
-                        <figcaption>Foto 06</figcaption>
-                    </figure>
-
-                    <figure>
-                        <img src="imagens/imagens_residencial/foto_07.jpeg"
-                             alt="Foto 07 do empreendimento residencial" loading="lazy">
-                        <figcaption>Foto 07</figcaption>
-                    </figure>
-
-                    <figure>
-                        <img src="imagens/imagens_residencial/foto_08.jpeg"
-                             alt="Foto 08 do empreendimento residencial" loading="lazy">
-                        <figcaption>Foto 08</figcaption>
-                    </figure>
-
-                    <figure>
-                        <img src="imagens/imagens_residencial/foto_09.jpeg"
-                             alt="Foto 09 do empreendimento residencial" loading="lazy">
-                        <figcaption>Foto 09</figcaption>
-                    </figure>
-
-                    <figure>
-                        <img src="imagens/imagens_residencial/foto_10.jpeg"
-                             alt="Foto 10 do empreendimento residencial" loading="lazy">
-                        <figcaption>Foto 10</figcaption>
+                    <figure class="empreendimento-cartao">
+                        <button class="galeria-abrir" type="button"
+                                aria-haspopup="dialog"
+                                aria-controls="galeria-dialog"
+                                aria-label="Abrir fotos do Empreendimento A">
+                            <img src="imagens/imagens_residencial/foto_01.jpeg"
+                                 alt="" loading="eager">
+                            <span class="galeria-sobreposicao">
+                                <span>Visualizar galeria</span>
+                                <strong>10 fotos</strong>
+                            </span>
+                        </button>
+                        <figcaption>Empreendimento A</figcaption>
                     </figure>
                 </div>
 
@@ -117,6 +74,42 @@
                         Verifique nossas unidades disponíveis
                     </a>
                 </div>
+
+                <dialog class="galeria-dialog" id="galeria-dialog"
+                        aria-labelledby="galeria-titulo">
+                    <div class="galeria-dialog-conteudo">
+                        <div class="galeria-dialog-cabecalho">
+                            <h2 id="galeria-titulo">Empreendimento A</h2>
+                            <button class="galeria-fechar" type="button"
+                                    aria-label="Fechar galeria" data-fechar-galeria>
+                                &times;
+                            </button>
+                        </div>
+
+                        <div class="galeria-visualizador">
+                            <figure>
+                                <img id="galeria-imagem"
+                                     src="imagens/imagens_residencial/foto_01.jpeg"
+                                     alt="Foto 01 do empreendimento residencial">
+                                <figcaption id="galeria-legenda"
+                                            aria-live="polite" aria-atomic="true">
+                                    Foto 1 de 10
+                                </figcaption>
+                            </figure>
+
+                            <div class="galeria-navegacao">
+                                <button class="galeria-controle" type="button"
+                                        aria-label="Exibir foto anterior" data-foto-anterior>
+                                    Anterior
+                                </button>
+                                <button class="galeria-controle" type="button"
+                                        aria-label="Exibir próxima foto" data-proxima-foto>
+                                    Próxima
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </dialog>
 
             </div>
         </section>
