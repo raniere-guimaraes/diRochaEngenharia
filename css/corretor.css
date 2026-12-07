@@ -77,6 +77,10 @@ button + button {
     margin-top: 10px;
 }
 
+#botao-voltar[hidden] {
+    display: none;
+}
+
 .link-redefinir-senha {
     display: block;
     margin: 0 0 12px;

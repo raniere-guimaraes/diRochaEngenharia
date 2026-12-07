@@ -1,11 +1,12 @@
-document
-  .getElementById("formulario-redefinir")
-  .addEventListener("submit", function (event) {
+const formularioRedefinir = document.getElementById("formulario-redefinir");
+
+formularioRedefinir.addEventListener("submit", function (event) {
     event.preventDefault();
 
     const senhaAtual = document.getElementById("senha-atual").value;
     const novaSenha = document.getElementById("nova-senha").value;
     const mensagem = document.getElementById("mensagem");
+    const botaoVoltar = document.getElementById("botao-voltar");
 
     if (senhaAtual !== obterSenhaCorretor()) {
       mensagem.textContent = "A senha atual está incorreta.";
@@ -23,7 +24,8 @@ document
     }
 
     salvarSenhaCorretor(novaSenha);
+    formularioRedefinir.hidden = true;
     mensagem.textContent =
       "Senha redefinida com sucesso. Volte à Área do Corretor para entrar com a nova senha.";
-    document.getElementById("formulario-redefinir").reset();
+    botaoVoltar.hidden = false;
   });
