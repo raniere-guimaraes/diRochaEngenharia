@@ -9,6 +9,7 @@
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/unidades_disponiveis.css">
+    <script src="js/carrossel-unidades.js" defer></script>
 </head>
 
 <body>
@@ -73,74 +74,179 @@
 
                 </div>
 
-                <div class="planta-container">
+                <div class="carrossel" id="carrossel-plantas" role="region"
+                     aria-roledescription="carrossel" aria-label="Plantas baixas do empreendimento">
 
-                    <div class="planta">
+                    <div class="carrossel-slide" role="group" aria-roledescription="slide"
+                         aria-label="Planta 1 de 2">
 
-                        <div class="apartamento disponivel"
-                             id="ap-101"
-                             data-unidade="101">
+                        <h3 class="carrossel-titulo">Planta do 1º pavimento: A101 a A106</h3>
 
-                            <span class="numero">A101</span>
-                            <strong>APARTAMENTO</strong>
-                            <small>Disponível</small>
+                        <div class="planta-container">
+
+                            <div class="planta">
+
+                                <div class="apartamento disponivel"
+                                     id="ap-101"
+                                     data-unidade="101">
+
+                                    <span class="numero">A101</span>
+                                    <strong>APARTAMENTO</strong>
+                                    <small>Disponível</small>
+
+                                </div>
+
+                                <div class="apartamento reservado"
+                                     id="ap-102"
+                                     data-unidade="102">
+
+                                    <span class="numero">A102</span>
+                                    <strong>APARTAMENTO</strong>
+                                    <small>Reservado</small>
+
+                                </div>
+
+                                <div class="apartamento disponivel"
+                                     id="ap-103"
+                                     data-unidade="103">
+
+                                    <span class="numero">A103</span>
+                                    <strong>APARTAMENTO</strong>
+                                    <small>Disponível</small>
+
+                                </div>
+
+                                <div class="corredor">
+                                    CIRCULAÇÃO / CORREDOR
+                                </div>
+
+                                <div class="apartamento disponivel"
+                                     id="ap-104"
+                                     data-unidade="104">
+
+                                    <span class="numero">A104</span>
+                                    <strong>APARTAMENTO</strong>
+                                    <small>Disponível</small>
+
+                                </div>
+
+                                <div class="apartamento vendido"
+                                     id="ap-105"
+                                     data-unidade="105">
+
+                                    <span class="numero">A105</span>
+                                    <strong>APARTAMENTO</strong>
+                                    <small>Vendido</small>
+
+                                </div>
+
+                                <div class="apartamento disponivel"
+                                     id="ap-106"
+                                     data-unidade="106">
+
+                                    <span class="numero">A106</span>
+                                    <strong>APARTAMENTO</strong>
+                                    <small>Disponível</small>
+
+                                </div>
+
+                            </div>
 
                         </div>
 
-                        <div class="apartamento reservado"
-                             id="ap-102"
-                             data-unidade="102">
+                    </div>
 
-                            <span class="numero">A102</span>
-                            <strong>APARTAMENTO</strong>
-                            <small>Reservado</small>
+                    <div class="carrossel-slide" role="group" aria-roledescription="slide"
+                         aria-label="Planta 2 de 2" hidden>
+
+                        <h3 class="carrossel-titulo">Planta do 2º pavimento: A201 a A206</h3>
+
+                        <div class="planta-container">
+
+                            <div class="planta">
+
+                                <div class="apartamento disponivel"
+                                     id="ap-201"
+                                     data-unidade="201">
+
+                                    <span class="numero">A201</span>
+                                    <strong>APARTAMENTO</strong>
+                                    <small>Disponível</small>
+
+                                </div>
+
+                                <div class="apartamento reservado"
+                                     id="ap-202"
+                                     data-unidade="202">
+
+                                    <span class="numero">A202</span>
+                                    <strong>APARTAMENTO</strong>
+                                    <small>Reservado</small>
+
+                                </div>
+
+                                <div class="apartamento disponivel"
+                                     id="ap-203"
+                                     data-unidade="203">
+
+                                    <span class="numero">A203</span>
+                                    <strong>APARTAMENTO</strong>
+                                    <small>Disponível</small>
+
+                                </div>
+
+                                <div class="corredor">
+                                    CIRCULAÇÃO / CORREDOR
+                                </div>
+
+                                <div class="apartamento disponivel"
+                                     id="ap-204"
+                                     data-unidade="204">
+
+                                    <span class="numero">A204</span>
+                                    <strong>APARTAMENTO</strong>
+                                    <small>Disponível</small>
+
+                                </div>
+
+                                <div class="apartamento vendido"
+                                     id="ap-205"
+                                     data-unidade="205">
+
+                                    <span class="numero">A205</span>
+                                    <strong>APARTAMENTO</strong>
+                                    <small>Vendido</small>
+
+                                </div>
+
+                                <div class="apartamento disponivel"
+                                     id="ap-206"
+                                     data-unidade="206">
+
+                                    <span class="numero">A206</span>
+                                    <strong>APARTAMENTO</strong>
+                                    <small>Disponível</small>
+
+                                </div>
+
+                            </div>
 
                         </div>
 
-                        <div class="apartamento disponivel"
-                             id="ap-103"
-                             data-unidade="103">
+                    </div>
 
-                            <span class="numero">A103</span>
-                            <strong>APARTAMENTO</strong>
-                            <small>Disponível</small>
-
-                        </div>
-
-                        <div class="corredor">
-                            CIRCULAÇÃO / CORREDOR
-                        </div>
-
-                        <div class="apartamento disponivel"
-                             id="ap-104"
-                             data-unidade="104">
-
-                            <span class="numero">A104</span>
-                            <strong>APARTAMENTO</strong>
-                            <small>Disponível</small>
-
-                        </div>
-
-                        <div class="apartamento vendido"
-                             id="ap-105"
-                             data-unidade="105">
-
-                            <span class="numero">A105</span>
-                            <strong>APARTAMENTO</strong>
-                            <small>Vendido</small>
-
-                        </div>
-
-                        <div class="apartamento disponivel"
-                             id="ap-106"
-                             data-unidade="106">
-
-                            <span class="numero">A106</span>
-                            <strong>APARTAMENTO</strong>
-                            <small>Disponível</small>
-
-                        </div>
-
+                    <div class="carrossel-controles">
+                        <button type="button" class="carrossel-botao" data-slide-anterior
+                                aria-label="Exibir planta anterior">
+                            Anterior
+                        </button>
+                        <span class="carrossel-status" aria-live="polite" aria-atomic="true">
+                            Planta 1 de 2
+                        </span>
+                        <button type="button" class="carrossel-botao" data-proximo-slide
+                                aria-label="Exibir próxima planta">
+                            Próxima
+                        </button>
                     </div>
 
                 </div>
