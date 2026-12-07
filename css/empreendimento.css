@@ -1,0 +1,56 @@
+.galeria-empreendimento {
+    padding: 60px 0;
+    background-color: #F3F5F7;
+}
+
+.titulo-empreendimento {
+    margin-bottom: 35px;
+    color: #172C46;
+    font-size: 32px;
+    text-align: center;
+}
+
+.galeria-fotos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.galeria-fotos figure {
+    overflow: hidden;
+    margin: 0;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.galeria-fotos img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.galeria-fotos figcaption {
+    padding: 10px 14px;
+    color: #526171;
+    font-size: 14px;
+}
+
+.galeria-unidades-link {
+    margin-top: 30px;
+    text-align: center;
+}
+
+@media (max-width: 480px) {
+    .galeria-empreendimento {
+        padding: 40px 0;
+    }
+
+    .titulo-empreendimento {
+        font-size: 26px;
+    }
+
+    .galeria-fotos {
+        grid-template-columns: 1fr;
+    }
+}
