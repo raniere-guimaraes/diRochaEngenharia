@@ -85,7 +85,8 @@
       }
 
       localStorage.setItem(chavePrefixo + unidade, status);
-      window.location.href = "unidades_disponiveis.html";
+      aplicarStatusNasUnidades();
+      mensagem.textContent = "Alteração realizada com sucesso!";
     });
   }
 
