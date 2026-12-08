@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gerenciar unidades | di Rocha Engenharia</title>
+
+    <link rel="stylesheet" href="css/corretor.css">
+    <link rel="stylesheet" href="css/unidades_disponiveis.css">
+    <link rel="stylesheet" href="css/corretor-area.css">
+    <script src="js/unidades-status.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>Área do Corretor</h1>
+        <p>Selecione a unidade e a situação desejada.</p>
+
+        <form id="formulario-status">
+
+            <label for="unidade">Unidade:</label>
+            <select id="unidade" required>
+                <optgroup label="1º pavimento">
+                    <option value="101">A101</option>
+                    <option value="102">A102</option>
+                    <option value="103">A103</option>
+                    <option value="104">A104</option>
+                    <option value="105">A105</option>
+                    <option value="106">A106</option>
+                </optgroup>
+                <optgroup label="2º pavimento">
+                    <option value="201">A201</option>
+                    <option value="202">A202</option>
+                    <option value="203">A203</option>
+                    <option value="204">A204</option>
+                    <option value="205">A205</option>
+                    <option value="206">A206</option>
+                </optgroup>
+            </select>
+
+            <label for="status">Situação:</label>
+            <select id="status" required>
+                <option value="disponivel">Disponível</option>
+                <option value="reservado">Reservado</option>
+                <option value="vendido">Vendido</option>
+            </select>
+
+            <button type="submit">OK</button>
+
+        </form>
+
+        <p id="mensagem" aria-live="polite"></p>
+
+        <section class="mapa-unidades" aria-labelledby="titulo-mapa-unidades">
+            <h2 id="titulo-mapa-unidades">Visão geral das unidades</h2>
+
+            <div class="legenda">
+                <div class="legenda-item">
+                    <span class="cor-disponivel"></span>
+                    Disponível
+                </div>
+                <div class="legenda-item">
+                    <span class="cor-reservado"></span>
+                    Reservado
+                </div>
+                <div class="legenda-item">
+                    <span class="cor-vendido"></span>
+                    Vendido
+                </div>
+            </div>
+
+            <section class="mapa-pavimento" aria-labelledby="titulo-pavimento-1">
+                <h3 id="titulo-pavimento-1">1º pavimento</h3>
+
+                <div class="planta-container">
+                    <div class="planta">
+                        <div class="apartamento disponivel" id="area-ap-101" data-unidade="101">
+                            <span class="numero">A101</span>
+                            <strong>APARTAMENTO</strong>
+                            <small>Disponível</small>
+                        </div>
+
+                        <div class="apartamento reservado" id="area-ap-102" data-unidade="102">
+                            <span class="numero">A102</span>
+                            <strong>APARTAMENTO</strong>
+                            <small>Reservado</small>
+                        </div>
+
+                        <div class="apartamento disponivel" id="area-ap-103" data-unidade="103">
+                            <span class="numero">A103</span>
+                            <strong>APARTAMENTO</strong>
+                            <small>Disponível</small>
+                        </div>
+
+                        <div class="corredor">CIRCULAÇÃO / CORREDOR</div>
+
+                        <div class="apartamento disponivel" id="area-ap-104" data-unidade="104">
+                            <span class="numero">A104</span>
+                            <strong>APARTAMENTO</strong>
+                            <small>Disponível</small>
+                        </div>
+
+                        <div class="apartamento vendido" id="area-ap-105" data-unidade="105">
+                            <span class="numero">A105</span>
+                            <strong>APARTAMENTO</strong>
+                            <small>Vendido</small>
+                        </div>
+
+                        <div class="apartamento disponivel" id="area-ap-106" data-unidade="106">
+                            <span class="numero">A106</span>
+                            <strong>APARTAMENTO</strong>
+                            <small>Disponível</small>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mapa-pavimento" aria-labelledby="titulo-pavimento-2">
+                <h3 id="titulo-pavimento-2">2º pavimento</h3>
+
+                <div class="planta-container">
+                    <div class="planta">
+                        <div class="apartamento vendido" id="area-ap-201" data-unidade="201">
+                            <span class="numero">A201</span>
+                            <strong>APARTAMENTO</strong>
+                            <small>Vendido</small>
+                        </div>
+
+                        <div class="apartamento disponivel" id="area-ap-202" data-unidade="202">
+                            <span class="numero">A202</span>
+                            <strong>APARTAMENTO</strong>
+                            <small>Disponível</small>
+                        </div>
+
+                        <div class="apartamento disponivel" id="area-ap-203" data-unidade="203">
+                            <span class="numero">A203</span>
+                            <strong>APARTAMENTO</strong>
+                            <small>Disponível</small>
+                        </div>
+
+                        <div class="corredor">CIRCULAÇÃO / CORREDOR</div>
+
+                        <div class="apartamento disponivel" id="area-ap-204" data-unidade="204">
+                            <span class="numero">A204</span>
+                            <strong>APARTAMENTO</strong>
+                            <small>Disponível</small>
+                        </div>
+
+                        <div class="apartamento disponivel" id="area-ap-205" data-unidade="205">
+                            <span class="numero">A205</span>
+                            <strong>APARTAMENTO</strong>
+                            <small>Disponível</small>
+                        </div>
+
+                        <div class="apartamento reservado" id="area-ap-206" data-unidade="206">
+                            <span class="numero">A206</span>
+                            <strong>APARTAMENTO</strong>
+                            <small>Reservado</small>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+    </main>
+
+</body>
+</html>

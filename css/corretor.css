@@ -39,7 +39,8 @@ label {
 }
 
 /* Campos de entrada */
-input {
+input,
+select {
     width: 100%;
     padding: 5px;
     margin-bottom: 20px;
@@ -52,7 +53,8 @@ input {
 }
 
 /* Destaque ao selecionar um campo */
-input:focus {
+input:focus,
+select:focus {
     outline: none;
     border-color: #2878b5;
 }

@@ -37,5 +37,6 @@ document
     else {
       document.getElementById("mensagem").textContent =
         "Bem-vindo(a), " + usuario + "!";
+      window.location.href = "corretor_area.html";
     }
   });

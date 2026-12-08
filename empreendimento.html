@@ -88,25 +88,27 @@
 
                         <div class="galeria-visualizador">
                             <figure>
-                                <img id="galeria-imagem"
-                                     src="imagens/imagens_residencial/foto_01.jpeg"
-                                     alt="Foto 01 do empreendimento residencial">
+                                <div class="galeria-imagem-wrap">
+                                    <img id="galeria-imagem"
+                                         src="imagens/imagens_residencial/foto_01.jpeg"
+                                         alt="Foto 01 do empreendimento residencial">
+
+                                    <div class="galeria-navegacao">
+                                        <button class="galeria-controle" type="button"
+                                                aria-label="Exibir foto anterior" data-foto-anterior>
+                                            <span aria-hidden="true">&larr;</span>
+                                        </button>
+                                        <button class="galeria-controle" type="button"
+                                                aria-label="Exibir próxima foto" data-proxima-foto>
+                                            <span aria-hidden="true">&rarr;</span>
+                                        </button>
+                                    </div>
+                                </div>
                                 <figcaption id="galeria-legenda"
                                             aria-live="polite" aria-atomic="true">
                                     Foto 1 de 10
                                 </figcaption>
                             </figure>
-
-                            <div class="galeria-navegacao">
-                                <button class="galeria-controle" type="button"
-                                        aria-label="Exibir foto anterior" data-foto-anterior>
-                                    Anterior
-                                </button>
-                                <button class="galeria-controle" type="button"
-                                        aria-label="Exibir próxima foto" data-proxima-foto>
-                                    Próxima
-                                </button>
-                            </div>
                         </div>
                     </div>
                 </dialog>
