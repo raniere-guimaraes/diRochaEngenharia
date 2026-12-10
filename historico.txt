@@ -1,0 +1,22 @@
+[33mc2655a9[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Adição do botão sair da área do corretor
+[33m9d520a8[m Atualização dos diretórios
+[33m8a4b270[m Atualização página corretor_area
+[33mb99f04a[m Criação da Página cliente_area
+[33m723cf7a[m Atualização apresentação fotos
+[33m1f89d8d[m Atualização Página Mensagem
+[33md2199ba[m Fotos Página Empreendimento
+[33m31a85c9[m Ajuste Redefinição de Senha
+[33mf2d9519[m Adicionando Carrossel
+[33m823d1d4[m Adição da Página de Unidades
+[33m40719a4[m Atualização Logo
+[33me95e05b[m Nova Atualização
+[33mb743258[m redefinir de senha do corretor
+[33m752fa03[m Nova atualização
+[33m1b3efbd[m nova atualização
+[33me088647[m atualização recente
+[33m82a8db4[m nova atualização
+[33mab4ed99[m alteração git
+[33md6c0ab2[m segunda atualização
+[33m3d9d57c[m atualização site
+[33m8b5dbe0[m alteração de teste
+[33mf004a30[m Initial commit
