@@ -6,7 +6,7 @@ const fotosEmpreendimento = Array.from({ length: 10 }, function (_, indice) {
   const numeroFoto = String(indice + 1).padStart(2, "0");
 
   return {
-    src: "imagens/imagens_residencial/foto_" + numeroFoto + ".jpeg",
+    src: "../../imagens/imagens_residencial/foto_" + numeroFoto + ".jpeg",
     alt: "Foto " + numeroFoto + " do empreendimento residencial"
   };
 });

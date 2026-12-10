@@ -10,8 +10,40 @@ main.container {
     padding: 30px;
 }
 
-main.container > h1 {
+.corretor-area-cabecalho {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    margin-bottom: 12px;
+}
+
+.corretor-area-cabecalho h1 {
     color: #172C46;
+    margin: 0;
+}
+
+.botao-sair {
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 8px 14px;
+    border-radius: 5px;
+    color: #FFFFFF;
+    background-color: #172C46;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.botao-sair:hover {
+    color: #172C46;
+    background-color: #B8955B;
+}
+
+.botao-sair:focus-visible {
+    outline: 3px solid #B8955B;
+    outline-offset: 3px;
 }
 
 #formulario-status {
@@ -51,5 +83,20 @@ main.container > h1 {
     main.container {
         width: 96%;
         padding: 18px 12px;
+    }
+
+    .corretor-area-cabecalho {
+        justify-content: space-between;
+    }
+
+    .corretor-area-cabecalho h1 {
+        font-size: 20px;
+        text-align: left;
+    }
+
+    .botao-sair {
+        position: static;
+        flex: 0 0 auto;
+        padding: 7px 10px;
     }
 }
