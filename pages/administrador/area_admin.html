@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>di Rocha Engenharia | Área do Administrador</title>
+
+        <link rel="stylesheet" href="../../css/style.css">
+        <link rel="stylesheet" href="../../css/area-admin.css">
+    </head>
+    <body>
+        <header class="area-admin-header">
+            <h1>Área do Administrador</h1>
+            <a class="area-admin-sair" href="../../index.html">Sair</a>
+        </header>
+
+        <main class="area-admin-main">
+            <section class="area-admin-card" aria-labelledby="titulo-usuarios">
+                <div class="area-admin-titulo">
+                    <p>Painel Administrativo</p>
+                    <h2 id="titulo-usuarios">Usuários Cadastrados</h2>
+                </div>
+
+                <div class="area-admin-tabela-wrapper">
+                    <table class="area-admin-tabela">
+                        <thead>
+                            <tr>
+                                <th scope="col">Nome do Usuário</th>
+                                <th scope="col">Tipo do Usuário</th>
+                                <th scope="col">Gerenciar</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>admin</td>
+                                <td>Administrador</td>
+                                <td>
+                                    <button type="button" aria-label="Gerenciar usuário admin">
+                                        Gerenciar
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>leonardo.lima</td>
+                                <td>Corretor</td>
+                                <td>
+                                    <button type="button" aria-label="Gerenciar usuário leonardo.lima">
+                                        Gerenciar
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>raniere.rocha</td>
+                                <td>Corretor</td>
+                                <td>
+                                    <button type="button" aria-label="Gerenciar usuário raniere.rocha">
+                                        Gerenciar
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>
