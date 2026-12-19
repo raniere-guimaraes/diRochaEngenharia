@@ -1,6 +1,9 @@
 const chaveSenhaCorretor = "senhaCorreta";
 const prefixoSenhaCorretor = "senhaCorretor:";
-const chaveResetSenhaRaniere = "senhaRaniereRestaurada";
+const chavesResetSenha = {
+  admin: "senhaAdminRestaurada",
+  "raniere.rocha": "senhaRaniereRestaurada"
+};
 const senhaPadraoCorretor = "123456";
 
 function obterSenhaCorretor(usuario) {
@@ -8,12 +11,10 @@ function obterSenhaCorretor(usuario) {
     return localStorage.getItem(chaveSenhaCorretor) || senhaPadraoCorretor;
   }
 
-  if (
-    usuario === "raniere.rocha" &&
-    localStorage.getItem(chaveResetSenhaRaniere) !== "true"
-  ) {
+  const chaveReset = chavesResetSenha[usuario];
+  if (chaveReset && localStorage.getItem(chaveReset) !== "true") {
     localStorage.setItem(prefixoSenhaCorretor + usuario, senhaPadraoCorretor);
-    localStorage.setItem(chaveResetSenhaRaniere, "true");
+    localStorage.setItem(chaveReset, "true");
   }
 
   const senhaIndividual = localStorage.getItem(prefixoSenhaCorretor + usuario);

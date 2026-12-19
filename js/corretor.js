@@ -34,6 +34,9 @@ document
     else {
       document.getElementById("mensagem").textContent =
         "Bem-vindo(a), " + usuario + "!";
-      window.location.href = "menu_corretor.html";
+      window.location.href =
+        usuario === usuarioCorreto_1
+          ? "../administrador/area_admin.html"
+          : "menu_corretor.html";
     }
   });
