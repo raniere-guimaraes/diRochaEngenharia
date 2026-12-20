@@ -24,7 +24,3 @@ function obterSenhaCorretor(usuario) {
 
   return localStorage.getItem(chaveSenhaCorretor) || senhaPadraoCorretor;
 }
-
-function salvarSenhaCorretor(usuario, senha) {
-  localStorage.setItem(prefixoSenhaCorretor + usuario, senha);
-}
