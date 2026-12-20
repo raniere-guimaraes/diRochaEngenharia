@@ -8,6 +8,7 @@
 
         <link rel="stylesheet" href="../../css/style.css">
         <link rel="stylesheet" href="../../css/area-admin.css">
+        <script src="../../js/area-admin.js" defer></script>
     </head>
     <body>
         <header class="area-admin-header">
@@ -36,27 +37,60 @@
                                 <td>admin</td>
                                 <td>Administrador</td>
                                 <td>
-                                    <button type="button" aria-label="Gerenciar usuário admin">
+                                    <button class="area-admin-gerenciar" type="button"
+                                            aria-label="Gerenciar usuário admin"
+                                            aria-expanded="false" aria-controls="acoes-admin"
+                                            data-admin-actions-toggle>
                                         Gerenciar
                                     </button>
+                                    <div class="area-admin-acoes" id="acoes-admin" hidden
+                                         aria-labelledby="titulo-acoes-admin">
+                                        <p id="titulo-acoes-admin">Opções para admin</p>
+                                        <small>Ações ainda não disponíveis.</small>
+                                        <button class="area-admin-acao" type="button" disabled>Redefinir Senha</button>
+                                        <button class="area-admin-acao" type="button" disabled>Alterar Tipo de Usuário</button>
+                                        <button class="area-admin-acao" type="button" disabled>Excluir Usuário</button>
+                                    </div>
                                 </td>
                             </tr>
                             <tr>
                                 <td>leonardo.lima</td>
                                 <td>Corretor</td>
                                 <td>
-                                    <button type="button" aria-label="Gerenciar usuário leonardo.lima">
+                                    <button class="area-admin-gerenciar" type="button"
+                                            aria-label="Gerenciar usuário leonardo.lima"
+                                            aria-expanded="false" aria-controls="acoes-leonardo"
+                                            data-admin-actions-toggle>
                                         Gerenciar
                                     </button>
+                                    <div class="area-admin-acoes" id="acoes-leonardo" hidden
+                                         aria-labelledby="titulo-acoes-leonardo">
+                                        <p id="titulo-acoes-leonardo">Opções para leonardo.lima</p>
+                                        <small>Ações ainda não disponíveis.</small>
+                                        <button class="area-admin-acao" type="button" disabled>Redefinir Senha</button>
+                                        <button class="area-admin-acao" type="button" disabled>Alterar Tipo de Usuário</button>
+                                        <button class="area-admin-acao" type="button" disabled>Excluir Usuário</button>
+                                    </div>
                                 </td>
                             </tr>
                             <tr>
                                 <td>raniere.rocha</td>
                                 <td>Corretor</td>
                                 <td>
-                                    <button type="button" aria-label="Gerenciar usuário raniere.rocha">
+                                    <button class="area-admin-gerenciar" type="button"
+                                            aria-label="Gerenciar usuário raniere.rocha"
+                                            aria-expanded="false" aria-controls="acoes-raniere"
+                                            data-admin-actions-toggle>
                                         Gerenciar
                                     </button>
+                                    <div class="area-admin-acoes" id="acoes-raniere" hidden
+                                         aria-labelledby="titulo-acoes-raniere">
+                                        <p id="titulo-acoes-raniere">Opções para raniere.rocha</p>
+                                        <small>Ações ainda não disponíveis.</small>
+                                        <button class="area-admin-acao" type="button" disabled>Redefinir Senha</button>
+                                        <button class="area-admin-acao" type="button" disabled>Alterar Tipo de Usuário</button>
+                                        <button class="area-admin-acao" type="button" disabled>Excluir Usuário</button>
+                                    </div>
                                 </td>
                             </tr>
                         </tbody>

@@ -111,6 +111,46 @@ body {
     background: #967442;
 }
 
+.area-admin-acoes {
+    display: grid;
+    gap: 8px;
+    min-width: 230px;
+    margin-top: 12px;
+    padding: 12px;
+    border: 1px solid #E1E6EC;
+    border-radius: 6px;
+    background: #F8F9FB;
+}
+
+.area-admin-acoes[hidden] {
+    display: none;
+}
+
+.area-admin-acoes p {
+    margin: 0 0 2px;
+    color: #526174;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.area-admin-acoes small {
+    color: #687789;
+    font-size: 12px;
+}
+
+.area-admin-tabela button.area-admin-acao {
+    width: 100%;
+    padding: 8px 10px;
+    background: #E8ECF0;
+    color: #687789;
+    cursor: not-allowed;
+    font-size: 13px;
+}
+
+.area-admin-tabela button.area-admin-acao:hover {
+    background: #E8ECF0;
+}
+
 .area-admin-tabela button:focus-visible,
 .area-admin-sair:focus-visible {
     outline: 3px solid #D6B77E;
