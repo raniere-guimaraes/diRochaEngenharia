@@ -138,6 +138,12 @@ body {
     font-size: 12px;
 }
 
+.area-admin-acoes [role="status"] {
+    min-height: 1em;
+    color: #25643B;
+    font-size: 12px;
+}
+
 .area-admin-tabela button.area-admin-acao {
     width: 100%;
     padding: 8px 10px;
@@ -145,6 +151,16 @@ body {
     color: #687789;
     cursor: not-allowed;
     font-size: 13px;
+}
+
+.area-admin-tabela button.area-admin-acao:not(:disabled) {
+    background: #B8955B;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.area-admin-tabela button.area-admin-acao:not(:disabled):hover {
+    background: #967442;
 }
 
 .area-admin-tabela button.area-admin-acao:hover {

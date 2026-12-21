@@ -24,3 +24,12 @@ function obterSenhaCorretor(usuario) {
 
   return localStorage.getItem(chaveSenhaCorretor) || senhaPadraoCorretor;
 }
+
+function redefinirSenhaCorretor(usuario) {
+  const usuariosPermitidos = ["admin", "leonardo.lima", "raniere.rocha"];
+  if (usuariosPermitidos.indexOf(usuario) === -1) {
+    throw new Error("Usuário inválido para redefinição de senha.");
+  }
+
+  localStorage.setItem(prefixoSenhaCorretor + usuario, senhaPadraoCorretor);
+}

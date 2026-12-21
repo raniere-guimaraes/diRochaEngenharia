@@ -8,6 +8,7 @@
 
         <link rel="stylesheet" href="../../css/style.css">
         <link rel="stylesheet" href="../../css/area-admin.css">
+        <script src="../../js/corretor-auth.js" defer></script>
         <script src="../../js/area-admin.js" defer></script>
     </head>
     <body>
@@ -46,10 +47,11 @@
                                     <div class="area-admin-acoes" id="acoes-admin" hidden
                                          aria-labelledby="titulo-acoes-admin">
                                         <p id="titulo-acoes-admin">Opções para admin</p>
-                                        <small>Ações ainda não disponíveis.</small>
-                                        <button class="area-admin-acao" type="button" disabled>Redefinir Senha</button>
+                                        <small>Alterar tipo e excluir usuário ainda não estão disponíveis.</small>
+                                        <button class="area-admin-acao" type="button" data-admin-password-reset="admin">Redefinir Senha</button>
                                         <button class="area-admin-acao" type="button" disabled>Alterar Tipo de Usuário</button>
                                         <button class="area-admin-acao" type="button" disabled>Excluir Usuário</button>
+                                        <small role="status" aria-live="polite" data-admin-password-reset-status></small>
                                     </div>
                                 </td>
                             </tr>
@@ -66,10 +68,11 @@
                                     <div class="area-admin-acoes" id="acoes-leonardo" hidden
                                          aria-labelledby="titulo-acoes-leonardo">
                                         <p id="titulo-acoes-leonardo">Opções para leonardo.lima</p>
-                                        <small>Ações ainda não disponíveis.</small>
-                                        <button class="area-admin-acao" type="button" disabled>Redefinir Senha</button>
+                                        <small>Alterar tipo e excluir usuário ainda não estão disponíveis.</small>
+                                        <button class="area-admin-acao" type="button" data-admin-password-reset="leonardo.lima">Redefinir Senha</button>
                                         <button class="area-admin-acao" type="button" disabled>Alterar Tipo de Usuário</button>
                                         <button class="area-admin-acao" type="button" disabled>Excluir Usuário</button>
+                                        <small role="status" aria-live="polite" data-admin-password-reset-status></small>
                                     </div>
                                 </td>
                             </tr>
@@ -86,10 +89,11 @@
                                     <div class="area-admin-acoes" id="acoes-raniere" hidden
                                          aria-labelledby="titulo-acoes-raniere">
                                         <p id="titulo-acoes-raniere">Opções para raniere.rocha</p>
-                                        <small>Ações ainda não disponíveis.</small>
-                                        <button class="area-admin-acao" type="button" disabled>Redefinir Senha</button>
+                                        <small>Alterar tipo e excluir usuário ainda não estão disponíveis.</small>
+                                        <button class="area-admin-acao" type="button" data-admin-password-reset="raniere.rocha">Redefinir Senha</button>
                                         <button class="area-admin-acao" type="button" disabled>Alterar Tipo de Usuário</button>
                                         <button class="area-admin-acao" type="button" disabled>Excluir Usuário</button>
+                                        <small role="status" aria-live="polite" data-admin-password-reset-status></small>
                                     </div>
                                 </td>
                             </tr>
