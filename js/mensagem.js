@@ -1,16 +1,19 @@
-const menuBtn = document.getElementById("mobile-menu");
-const navBar = document.querySelector(".nav-bar");
-const icon = document.querySelector(".icon");
+const formularioContato = document.getElementById("contact-form");
+const statusContato = document.getElementById("contact-status");
+const botaoEnvio = formularioContato.querySelector('button[type="submit"]');
 
-menuBtn.addEventListener("click", () => {
-  navBar.classList.toggle("active");
-  icon.classList.toggle("active");
-});
+if (typeof emailjs !== "undefined") {
+    emailjs.init("FLc2z-PglWtsUlY2x");
+}
 
-emailjs.init("FLc2z-PglWtsUlY2x");
-
-document.getElementById("contact-form").addEventListener("submit", function(event) {
+formularioContato.addEventListener("submit", function(event) {
     event.preventDefault();
+
+    if (typeof emailjs === "undefined") {
+        statusContato.textContent = "O serviço de envio está indisponível. Tente novamente mais tarde.";
+        console.error("EmailJS não foi carregado; a mensagem não foi enviada.");
+        return;
+    }
 
     const formData = {
         name: document.getElementById("name").value,
@@ -22,12 +25,18 @@ document.getElementById("contact-form").addEventListener("submit", function(even
     const serviceID = "service_iiu2jdl";
     const templateID = "template_n7dyog6";
 
+    botaoEnvio.disabled = true;
+    statusContato.textContent = "Enviando mensagem...";
+
     emailjs.send(serviceID, templateID, formData)
         .then(function() {
-            alert("Mensagem enviada com sucesso!");
-            document.getElementById("contact-form").reset();
+            statusContato.textContent = "Mensagem enviada com sucesso!";
+            formularioContato.reset();
         }, function(error) {
-            alert("Erro ao enviar mensagem. Por favor, tente novamente.");
+            statusContato.textContent = "Erro ao enviar mensagem. Por favor, tente novamente.";
             console.error("Erro ao enviar mensagem:", error);
+        })
+        .finally(function() {
+            botaoEnvio.disabled = false;
         });
 });
