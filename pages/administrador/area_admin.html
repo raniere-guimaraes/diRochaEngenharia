@@ -22,6 +22,8 @@
                 <div class="area-admin-titulo">
                     <p>Painel Administrativo</p>
                     <h2 id="titulo-usuarios">Usuários Cadastrados</h2>
+                    <small>As exclusões são aplicadas somente neste navegador.</small>
+                    <p role="status" aria-live="polite" data-admin-users-status></p>
                 </div>
 
                 <div class="area-admin-tabela-wrapper">
@@ -34,7 +36,7 @@
                             </tr>
                         </thead>
                         <tbody>
-                            <tr>
+                            <tr data-admin-user="admin">
                                 <td>admin</td>
                                 <td>Administrador</td>
                                 <td>
@@ -47,7 +49,7 @@
                                     <div class="area-admin-acoes" id="acoes-admin" hidden
                                          aria-labelledby="titulo-acoes-admin">
                                         <p id="titulo-acoes-admin">Opções para admin</p>
-                                        <small>Alterar tipo e excluir usuário ainda não estão disponíveis.</small>
+                                        <small>O usuário admin não pode ser excluído. Alterar tipo ainda não está disponível.</small>
                                         <button class="area-admin-acao" type="button" data-admin-password-reset="admin">Redefinir Senha</button>
                                         <button class="area-admin-acao" type="button" disabled>Alterar Tipo de Usuário</button>
                                         <button class="area-admin-acao" type="button" disabled>Excluir Usuário</button>
@@ -55,7 +57,7 @@
                                     </div>
                                 </td>
                             </tr>
-                            <tr>
+                            <tr data-admin-user="leonardo.lima">
                                 <td>leonardo.lima</td>
                                 <td>Corretor</td>
                                 <td>
@@ -68,15 +70,15 @@
                                     <div class="area-admin-acoes" id="acoes-leonardo" hidden
                                          aria-labelledby="titulo-acoes-leonardo">
                                         <p id="titulo-acoes-leonardo">Opções para leonardo.lima</p>
-                                        <small>Alterar tipo e excluir usuário ainda não estão disponíveis.</small>
+                                        <small>Alterar tipo de usuário ainda não está disponível.</small>
                                         <button class="area-admin-acao" type="button" data-admin-password-reset="leonardo.lima">Redefinir Senha</button>
                                         <button class="area-admin-acao" type="button" disabled>Alterar Tipo de Usuário</button>
-                                        <button class="area-admin-acao" type="button" disabled>Excluir Usuário</button>
+                                        <button class="area-admin-acao" type="button" data-admin-user-delete="leonardo.lima">Excluir Usuário</button>
                                         <small role="status" aria-live="polite" data-admin-password-reset-status></small>
                                     </div>
                                 </td>
                             </tr>
-                            <tr>
+                            <tr data-admin-user="raniere.rocha">
                                 <td>raniere.rocha</td>
                                 <td>Corretor</td>
                                 <td>
@@ -89,10 +91,10 @@
                                     <div class="area-admin-acoes" id="acoes-raniere" hidden
                                          aria-labelledby="titulo-acoes-raniere">
                                         <p id="titulo-acoes-raniere">Opções para raniere.rocha</p>
-                                        <small>Alterar tipo e excluir usuário ainda não estão disponíveis.</small>
+                                        <small>Alterar tipo de usuário ainda não está disponível.</small>
                                         <button class="area-admin-acao" type="button" data-admin-password-reset="raniere.rocha">Redefinir Senha</button>
                                         <button class="area-admin-acao" type="button" disabled>Alterar Tipo de Usuário</button>
-                                        <button class="area-admin-acao" type="button" disabled>Excluir Usuário</button>
+                                        <button class="area-admin-acao" type="button" data-admin-user-delete="raniere.rocha">Excluir Usuário</button>
                                         <small role="status" aria-live="polite" data-admin-password-reset-status></small>
                                     </div>
                                 </td>

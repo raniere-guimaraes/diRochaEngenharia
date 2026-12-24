@@ -24,10 +24,15 @@ main.container {
     margin: 0;
 }
 
-.botao-sair {
+.corretor-area-acoes {
     position: absolute;
-    top: 0;
     right: 0;
+    display: flex;
+    gap: 8px;
+}
+
+.botao-menu,
+.botao-sair {
     padding: 8px 14px;
     border-radius: 5px;
     color: #FFFFFF;
@@ -36,11 +41,21 @@ main.container {
     line-height: 1.2;
 }
 
+.botao-menu {
+    background-color: #B8955B;
+}
+
+.botao-menu:hover {
+    color: #172C46;
+    background-color: #D6B77E;
+}
+
 .botao-sair:hover {
     color: #172C46;
     background-color: #B8955B;
 }
 
+.botao-menu:focus-visible,
 .botao-sair:focus-visible {
     outline: 3px solid #B8955B;
     outline-offset: 3px;
@@ -94,9 +109,13 @@ main.container {
         text-align: left;
     }
 
-    .botao-sair {
+    .corretor-area-acoes {
         position: static;
         flex: 0 0 auto;
+    }
+
+    .botao-menu,
+    .botao-sair {
         padding: 7px 10px;
     }
 }

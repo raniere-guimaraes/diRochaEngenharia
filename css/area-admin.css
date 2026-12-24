@@ -63,6 +63,16 @@ body {
     font-size: clamp(24px, 4vw, 32px);
 }
 
+.area-admin-titulo > small {
+    color: #687789;
+}
+
+.area-admin-titulo [role="status"] {
+    min-height: 1em;
+    color: #25643B;
+    font-size: 13px;
+}
+
 .area-admin-tabela-wrapper {
     overflow-x: auto;
 }
