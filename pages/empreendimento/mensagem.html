@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js">
+  </script>
   <title>Contato</title>
   <link rel="stylesheet" href="../../css/style.css">
   <link rel="stylesheet" href="../../css/mensagem.css">
@@ -52,22 +55,22 @@
       </aside>
 
       <section class="formulario">
-        <form action="#" method="post">
+        <form id="contact-form" action="#" method="post">
           <div class="grupo">
-            <label for="nome">Nome completo <span>*</span></label>
-            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+            <label for="name">Nome completo <span>*</span></label>
+            <input type="text" id="name" name="name" placeholder="Digite seu nome completo" required>
           </div>
           <div class="grupo">
             <label for="email">E-mail <span>*</span></label>
             <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
           </div>
           <div class="grupo">
-            <label for="assunto">Assunto <span>*</span></label>
-            <input type="text" id="assunto" name="assunto" placeholder="Digite o assunto" required>
+            <label for="subject">Assunto <span>*</span></label>
+            <input type="text" id="subject" name="subject" placeholder="Digite o assunto" required>
           </div>
           <div class="grupo">
-            <label for="mensagem">Mensagem <span>*</span></label>
-            <textarea id="mensagem" name="mensagem" rows="6" placeholder="Escreva sua mensagem..." required></textarea>
+            <label for="message">Mensagem <span>*</span></label>
+            <textarea id="message" name="message" rows="6" placeholder="Escreva sua mensagem..." required></textarea>
           </div>
           <button class="botao enviar" type="submit">➤ &nbsp; Enviar mensagem</button>
           <p class="observacao"><span>*</span> Campos obrigatórios.</p>
@@ -81,5 +84,6 @@
     <p>☎ (91) 99999-9999 &nbsp; | &nbsp; ✉ contato@rochaengenharia.com.br &nbsp; | &nbsp; Águas Lindas – DF</p>
     <small>© 2026 Rocha Engenharia. Todos os direitos reservados.</small>
   </footer>
+  <script src="../../js/mensagem.js"></script>
 </body>
 </html>
