@@ -6,7 +6,7 @@ const fotosEmpreendimento = Array.from({ length: 10 }, function (_, indice) {
   const numeroFoto = String(indice + 1).padStart(2, "0");
 
   return {
-    src: "../../imagens/rocha-village/foto_" + numeroFoto + ".jpeg",
+    src: "../../assets/imagens/rocha-village/foto_" + numeroFoto + ".jpeg",
     alt: "Foto " + numeroFoto + " do empreendimento residencial"
   };
 });
