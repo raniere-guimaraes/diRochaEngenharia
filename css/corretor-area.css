@@ -24,6 +24,10 @@ main.container {
     margin: 0;
 }
 
+.corretor-area-instrucao {
+    text-align: center;
+}
+
 .corretor-area-acoes {
     position: absolute;
     right: 0;
